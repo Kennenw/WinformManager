@@ -1,0 +1,14 @@
+D:\LEARN DOT NET\wd\BHX\BHX.Repository\bin\Debug\net8.0\BHX.Repository.deps.json
+D:\LEARN DOT NET\wd\BHX\BHX.Repository\bin\Debug\net8.0\BHX.Repository.runtimeconfig.json
+D:\LEARN DOT NET\wd\BHX\BHX.Repository\bin\Debug\net8.0\BHX.Repository.dll
+D:\LEARN DOT NET\wd\BHX\BHX.Repository\bin\Debug\net8.0\BHX.Repository.pdb
+D:\LEARN DOT NET\wd\BHX\BHX.Repository\obj\Debug\net8.0\BHX.Repository.csproj.AssemblyReference.cache
+D:\LEARN DOT NET\wd\BHX\BHX.Repository\obj\Debug\net8.0\BHX.Repository.GeneratedMSBuildEditorConfig.editorconfig
+D:\LEARN DOT NET\wd\BHX\BHX.Repository\obj\Debug\net8.0\BHX.Repository.AssemblyInfoInputs.cache
+D:\LEARN DOT NET\wd\BHX\BHX.Repository\obj\Debug\net8.0\BHX.Repository.AssemblyInfo.cs
+D:\LEARN DOT NET\wd\BHX\BHX.Repository\obj\Debug\net8.0\BHX.Repository.csproj.CoreCompileInputs.cache
+D:\LEARN DOT NET\wd\BHX\BHX.Repository\obj\Debug\net8.0\BHX.Repository.dll
+D:\LEARN DOT NET\wd\BHX\BHX.Repository\obj\Debug\net8.0\refint\BHX.Repository.dll
+D:\LEARN DOT NET\wd\BHX\BHX.Repository\obj\Debug\net8.0\BHX.Repository.pdb
+D:\LEARN DOT NET\wd\BHX\BHX.Repository\obj\Debug\net8.0\BHX.Repository.genruntimeconfig.cache
+D:\LEARN DOT NET\wd\BHX\BHX.Repository\obj\Debug\net8.0\ref\BHX.Repository.dll

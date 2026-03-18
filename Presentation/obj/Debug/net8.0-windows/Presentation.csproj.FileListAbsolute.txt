@@ -1,0 +1,16 @@
+D:\LEARN DOT NET\wd\BHX\Presentation\bin\Debug\net8.0-windows\Presentation.exe
+D:\LEARN DOT NET\wd\BHX\Presentation\bin\Debug\net8.0-windows\Presentation.deps.json
+D:\LEARN DOT NET\wd\BHX\Presentation\bin\Debug\net8.0-windows\Presentation.runtimeconfig.json
+D:\LEARN DOT NET\wd\BHX\Presentation\bin\Debug\net8.0-windows\Presentation.dll
+D:\LEARN DOT NET\wd\BHX\Presentation\bin\Debug\net8.0-windows\Presentation.pdb
+D:\LEARN DOT NET\wd\BHX\Presentation\obj\Debug\net8.0-windows\Presentation.Home.resources
+D:\LEARN DOT NET\wd\BHX\Presentation\obj\Debug\net8.0-windows\Presentation.csproj.GenerateResource.cache
+D:\LEARN DOT NET\wd\BHX\Presentation\obj\Debug\net8.0-windows\Presentation.GeneratedMSBuildEditorConfig.editorconfig
+D:\LEARN DOT NET\wd\BHX\Presentation\obj\Debug\net8.0-windows\Presentation.AssemblyInfoInputs.cache
+D:\LEARN DOT NET\wd\BHX\Presentation\obj\Debug\net8.0-windows\Presentation.AssemblyInfo.cs
+D:\LEARN DOT NET\wd\BHX\Presentation\obj\Debug\net8.0-windows\Presentation.csproj.CoreCompileInputs.cache
+D:\LEARN DOT NET\wd\BHX\Presentation\obj\Debug\net8.0-windows\Presentation.dll
+D:\LEARN DOT NET\wd\BHX\Presentation\obj\Debug\net8.0-windows\refint\Presentation.dll
+D:\LEARN DOT NET\wd\BHX\Presentation\obj\Debug\net8.0-windows\Presentation.pdb
+D:\LEARN DOT NET\wd\BHX\Presentation\obj\Debug\net8.0-windows\Presentation.genruntimeconfig.cache
+D:\LEARN DOT NET\wd\BHX\Presentation\obj\Debug\net8.0-windows\ref\Presentation.dll

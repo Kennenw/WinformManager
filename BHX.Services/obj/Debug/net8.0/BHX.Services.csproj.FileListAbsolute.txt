@@ -1,0 +1,15 @@
+D:\LEARN DOT NET\wd\BHX\BHX.Services\bin\Debug\net8.0\BHX.Services.deps.json
+D:\LEARN DOT NET\wd\BHX\BHX.Services\bin\Debug\net8.0\BHX.Services.dll
+D:\LEARN DOT NET\wd\BHX\BHX.Services\bin\Debug\net8.0\BHX.Services.pdb
+D:\LEARN DOT NET\wd\BHX\BHX.Services\bin\Debug\net8.0\BHX.Repository.dll
+D:\LEARN DOT NET\wd\BHX\BHX.Services\bin\Debug\net8.0\BHX.Repository.pdb
+D:\LEARN DOT NET\wd\BHX\BHX.Services\obj\Debug\net8.0\BHX.Services.csproj.AssemblyReference.cache
+D:\LEARN DOT NET\wd\BHX\BHX.Services\obj\Debug\net8.0\BHX.Services.GeneratedMSBuildEditorConfig.editorconfig
+D:\LEARN DOT NET\wd\BHX\BHX.Services\obj\Debug\net8.0\BHX.Services.AssemblyInfoInputs.cache
+D:\LEARN DOT NET\wd\BHX\BHX.Services\obj\Debug\net8.0\BHX.Services.AssemblyInfo.cs
+D:\LEARN DOT NET\wd\BHX\BHX.Services\obj\Debug\net8.0\BHX.Services.csproj.CoreCompileInputs.cache
+D:\LEARN DOT NET\wd\BHX\BHX.Services\obj\Debug\net8.0\BHX.Serv.8D6FBCF0.Up2Date
+D:\LEARN DOT NET\wd\BHX\BHX.Services\obj\Debug\net8.0\BHX.Services.dll
+D:\LEARN DOT NET\wd\BHX\BHX.Services\obj\Debug\net8.0\refint\BHX.Services.dll
+D:\LEARN DOT NET\wd\BHX\BHX.Services\obj\Debug\net8.0\BHX.Services.pdb
+D:\LEARN DOT NET\wd\BHX\BHX.Services\obj\Debug\net8.0\ref\BHX.Services.dll
